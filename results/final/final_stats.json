@@ -1,0 +1,98 @@
+{
+  "xnli_test_all": {
+    "lora_only_correct": 2406,
+    "base_only_correct": 679,
+    "p_value": 1.3229595227986657e-224,
+    "macro_f1_diff_ci95": [
+      0.2068,
+      0.2282
+    ]
+  },
+  "xnli_test_en": {
+    "lora_only_correct": 1128,
+    "base_only_correct": 305,
+    "p_value": 4.5377991846945736e-111,
+    "macro_f1_diff_ci95": [
+      0.192,
+      0.2224
+    ]
+  },
+  "xnli_test_es": {
+    "lora_only_correct": 1278,
+    "base_only_correct": 374,
+    "p_value": 1.8695434431248404e-115,
+    "macro_f1_diff_ci95": [
+      0.213,
+      0.2438
+    ]
+  },
+  "clinical_probe_all": {
+    "lora_only_correct": 23,
+    "base_only_correct": 13,
+    "p_value": 0.13249816396273675,
+    "macro_f1_diff_ci95": [
+      0.0215,
+      0.2243
+    ]
+  },
+  "rq3_unsupported_neutral_recall": {
+    "base": 0.3684,
+    "lora": 0.6842,
+    "n": 19
+  },
+  "probe_by_item_type": [
+    {
+      "item_type": "controlled_contradiction",
+      "n": 46.0,
+      "acc_base": 0.7391,
+      "acc_lora": 0.6304
+    },
+    {
+      "item_type": "natural_pair",
+      "n": 24.0,
+      "acc_base": 0.7083,
+      "acc_lora": 0.7083
+    },
+    {
+      "item_type": "natural_sentence",
+      "n": 49.0,
+      "acc_base": 0.2041,
+      "acc_lora": 0.5102
+    }
+  ],
+  "probe_sha256": "5899ff55dbbf7836148b2df15d15b9a6d190d0136e6d4b1819c15816504e075a",
+  "probe_draft_agreement": 0.9076,
+  "error_profile": {
+    "errors": {
+      "neg_in_hypothesis": 0.16,
+      "number_in_pair": 0.17,
+      "hyp_words": 9.816,
+      "overlap": 0.392
+    },
+    "correct": {
+      "neg_in_hypothesis": 0.212,
+      "number_in_pair": 0.181,
+      "hyp_words": 9.413,
+      "overlap": 0.414
+    }
+  },
+  "error_confusions": {
+    "contradiction": {
+      "contradiction": 0,
+      "entailment": 346,
+      "neutral": 761
+    },
+    "entailment": {
+      "contradiction": 195,
+      "entailment": 0,
+      "neutral": 643
+    },
+    "neutral": {
+      "contradiction": 194,
+      "entailment": 272,
+      "neutral": 0
+    }
+  },
+  "merged_agreement_500": 1.0,
+  "repo_id": "QuadBMJ/qwen2.5-0.5b-instruct-lora-bilingual-clinical-nli"
+}

@@ -1,0 +1,30 @@
+{
+  "generated_date": "2026-12-01",
+  "note": "Repository revisions are pinned. Expected file SHA-256 values are in configs/expected_checksums.json; download_data.py records the observed values in data/raw/download_manifest.json.",
+  "sources": {
+    "xnli_hf": {
+      "repository": "facebook/xnli",
+      "revision": "b8dd5d7af51114dbda02c0e3f6133f332186418e",
+      "license_status": "CC-BY-NC-4.0 per authoritative XNLI repository LICENSE; MultiNLI source terms remain mixed by genre"
+    },
+    "xnli_original": {
+      "url": "https://dl.fbaipublicfiles.com/XNLI/XNLI-1.0.zip",
+      "version": "1.0"
+    },
+    "gem_cochrane": {
+      "repository": "GEM/cochrane-simplification",
+      "revision": "75a92ae445171fa1b7641a229bfe3c77c0d8723d",
+      "license_status": "CC-BY-4.0 per pinned dataset card"
+    },
+    "claramed1200_hf": {
+      "repository": "CLARA-MeD/claramed1200",
+      "revision": "5d4a64ea5b316302c34db7e13d63918859330edf",
+      "license_status": "HF metadata says CC-BY-NC-4.0; authoritative DIGITAL.CSIC record says CC-BY-NC-SA-4.0. Treat as unresolved conflict and apply the more restrictive CSIC terms pending written clarification."
+    },
+    "qwen_base": {
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "license_status": "Apache-2.0 shown by model repository at the pinned revision"
+    }
+  }
+}

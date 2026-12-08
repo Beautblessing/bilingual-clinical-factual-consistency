@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dc:simpledc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://purl.org/dc/elements/1.1/ http://dublincore.org/schemas/xmls/simpledc20021212.xsd">
+  <dc:creator>Bartolomé Rodríguez, Rocío</dc:creator>
+  <dc:creator>Terroba Reinares, Ana Rosa</dc:creator>
+  <dc:creator>Campillos-Llanos, Leonardo</dc:creator>
+  <dc:coverage>https://www.geonames.org/2510769/kingdom-of-spain.html</dc:coverage>
+  <dc:coverage>name=Spain; lat=40; long=-4</dc:coverage>
+  <dc:coverage>https://www.geonames.org/6255148/europe.html</dc:coverage>
+  <dc:coverage>name=Europe; lat=48.69096; long= 9.14062</dc:coverage>
+  <dc:coverage>start=2009; end=2023</dc:coverage>
+  <dc:date>2024-02-09T15:54:49Z</dc:date>
+  <dc:date>2024-02-09T15:54:49Z</dc:date>
+  <dc:date>2024-02-09</dc:date>
+  <dc:date>2024-02-09</dc:date>
+  <dc:identifier>Bartolomé Rodríguez, Rocío; Terroba Reinares, Ana Rosa; Campillos-Llanos, Leonardo; 2024; CLARA-MeD simplified sentences [Dataset]; DIGITAL.CSIC; https://doi.org/10.20350/digitalCSIC/16110</dc:identifier>
+  <dc:identifier>http://hdl.handle.net/10261/346579</dc:identifier>
+  <dc:description>A collection of 1200 pairs of technical and simplified sentences in two versions:&#xD;
+&#xD;
+-	Syntactically simplified sentences. &#xD;
+-	Sentences with syntactic and lexical simplification.&#xD;
+&#xD;
+This is a benchmark for medical text simplification in Spanish.</dc:description>
+  <dc:description>The data can be reproduced (partially or totally), as long as the source is provided. - The data come from EudraCT: We attribute the source as "EU Clinical Trials Register" in the publication or distribution of these data, and clearly state that the latest access to these data was June 2023 from https://www.clinicaltrialsregister.eu  The European Medicines Agency, according to current European Union and international legislation, is the owner of copyright and other intellectual property rights for documents and other content published on its website. Information and documents made available on the Agency's webpages are public and may be reproduced and/or distributed, totally or in part, irrespective of the means and/or the formats used, for non-commercial and commercial purposes, provided that the Agency is always acknowledged as the source of the material. Such acknowledgement must be included in each copy of the material. For further information, please, see: https://www.ema.europa.eu/en/about-us/legal-notice  - Some parts of the data come from CIMA/AEMPS: The copyright of the contents belongs to Centro de Información de Medicamentos (CIMA, 'Medicine Online Information Center'), from the Agencia Española de Medicamentos y Productos Sanitarios (AEMPS).  The latest access to the data was June 2023 from https://cima.aemps.es. Note that CIMA updates its contents regularly, and the data in the CLARA-MeD corpus might not be updated according to the version of the online contents.</dc:description>
+  <dc:description>This dataset contains 1200 manually simplified sentences (144 019 tokens) from clinical trials in Spanish. A total of 1040 announcements from the European Clinical Trials Register (EudraCT) were analyzed to select sentences with ambiguities or exceeding 25 words. Simplification criteria were devised in an annotation guideline, which is released publicly along the dataset.</dc:description>
+  <dc:description>This resource was collected in the CLARA-MeD project, with the goal of simplifying medical texts in the Spanish language and reduce the language barrier to patient's informed decision making. In particular, the project aims at developing linguistic resources for automatic medical term simplification in Spanish; and conducting experiments in automatic text simplification.</dc:description>
+  <dc:description>This dataset was collected in the CLARA-MeD project (PID2020- 116001RA-C33), with funding from the Spanish government by MCIN/AEI/10.13039/501100011033/, in project call: “Proyectos I+D+i Retos Investigación”.</dc:description>
+  <dc:description>- TSV file with the following fields:  1) File ID: EudraCT code.  2) Source: specialized sentence. 3) Syntactic simplification: a simplified sentence with syntax-level operations. 4) Syntactic and lexical simplification: a fully simplified sentence.  - Simplification guideline with linguistic criteria.</dc:description>
+  <dc:format>application/pdf</dc:format>
+  <dc:format>tsv</dc:format>
+  <dc:language>spa</dc:language>
+  <dc:publisher>DIGITAL.CSIC</dc:publisher>
+  <dc:relation>info:eu-repo/grantAgreement/AEI/Plan Estatal de Investigación Científica y Técnica y de Innovación 2017-2020/PID2020-116001RA-C33/ES/METODOS DE LA LINGUISTICA COMPUTACIONAL PARA LA LEGIBILIDAD Y SIMPLIFICACION AUTOMATICA DEL DISCURSO MEDICO /</dc:relation>
+  <dc:relation>Campillos-Llanos, Leonardo; Terroba Reinares, Ana Rosa; Zakhir Puig, Sofía; Valverde Mateos, Ana; Capllonch Carrión, Adrián; 2022; CLARA-MeD corpus [Dataset]; DIGITAL.CSIC; https://doi.org/10.20350/digitalCSIC/14644</dc:relation>
+  <dc:relation>Leonardo Campillos-Llanos, Ana Rosa Terroba Reinares, Rocío Bartolomé Rodríguez (2024) "Enhancing the understanding of clinical trials with a sentence-level simplification dataset". Procesamiento del lenguaje natural, nº 72: 31-43 http://hdl.handle.net/10261/359759</dc:relation>
+  <dc:relation>Campillos-Llanos, Leonardo; Terroba Reinares, Ana Rosa; Bartolomé, Rocío; Valverde, Ana; González, Cristina; Capllonch Carrión, Adrián; Heras, Jónathan (2024). "Replace, Paraphrase or Fine-tune? Evaluating Automatic Simplification for Medical Texts in Spanish". En Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024). ELRA Language Resource Association: 13929-13945 http://hdl.handle.net/10261/359770</dc:relation>
+  <dc:rights>openAccess</dc:rights>
+  <dc:subject>Biomedical natural language processing</dc:subject>
+  <dc:subject>Parallel sentences</dc:subject>
+  <dc:subject>Medical text simplification</dc:subject>
+  <dc:title>CLARA-MeD simplified sentences</dc:title>
+  <dc:type>dataset</dc:type>
+  <dc:identifier>https://doi.org/10.20350/digitalCSIC/16110</dc:identifier>
+  <dc:description>Peer reviewed</dc:description>
+  <dc:rights>https://creativecommons.org/licenses/by-nc-sa/4.0/</dc:rights>
+  <dc:contributor>Ministerio de Ciencia e Innovación (España)</dc:contributor>
+  <dc:contributor>Agencia Estatal de Investigación (España)</dc:contributor>
+  <dc:relation>Sí</dc:relation>
+  <dc:identifier>http://dx.doi.org/10.13039/501100004837</dc:identifier>
+  <dc:identifier>http://dx.doi.org/10.13039/501100011033</dc:identifier>
+  <dc:contributor>Campillos-Llanos, Leonardo [0000-0003-3040-1756]</dc:contributor>
+  <dc:contributor>Bartolomé Rodríguez, Rocío [0000-0002-4351-2618]</dc:contributor>
+  <dc:contributor>Campillos-Llanos, Leonardo [leonardo.campillos@csic.es]</dc:contributor>
+  <dc:type>http://purl.org/coar/resource_type/c_ddb1</dc:type>
+  <dc:subject>Linguistic research</dc:subject>
+  <dc:subject>Medical research</dc:subject>
+  <dc:contributor>Consejo Superior de Investigaciones Científicas [https://ror.org/02gfc7t72]</dc:contributor>
+</dc:simpledc>
+

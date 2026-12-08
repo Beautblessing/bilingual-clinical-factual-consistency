@@ -1,0 +1,93 @@
+{
+  "_note": "Reference SHA-256 values from the first verified data-preparation run (2026-12-01). download_data.py enforces data/raw values strictly; evidence files come from upstream pages that may change and only warn. verify_outputs.py enforces the processed-output values.",
+  "raw_sources": {
+    "data/raw/xnli_en_train.parquet": {
+      "sha256": "6be63cec9ec932a5790de82caee7ee4d00e5a50ef19b79f23b740732da143424",
+      "bytes": 50161923
+    },
+    "data/raw/xnli_es_train.parquet": {
+      "sha256": "f609c655a0c200168235609e7709bcf3ac48a465b4c6e90380093862a53a3a2a",
+      "bytes": 53162139
+    },
+    "data/raw/xnli_en_validation.parquet": {
+      "sha256": "42961a7b66dee147da655d78db8cbaac97b3dbcf898009acffec6cda2d80f2bf",
+      "bytes": 157207
+    },
+    "data/raw/xnli_es_validation.parquet": {
+      "sha256": "1913c1256f5b8761fba3f734e260d0b5e228a02ee31a8651ee915261cdf7c631",
+      "bytes": 173093
+    },
+    "data/raw/xnli-1.0.zip": {
+      "sha256": "4ba1d5e1afdb7161f0f23c66dc787802ccfa8a25a3ddd3b165a35e50df346ab1",
+      "bytes": 17865352
+    },
+    "data/raw/gem_cochrane_train.json": {
+      "sha256": "4b52d2e8a09aecb0f9d1fe8894927e49ca019e8cbd588dfa762ef8daab93e119",
+      "bytes": 13615698
+    },
+    "data/raw/gem_cochrane_validation.json": {
+      "sha256": "18c883a77ff20f718b71c05251146d9648022f277cd4dc345b43820cd6ba2d5f",
+      "bytes": 1538508
+    },
+    "data/raw/claramed1200.csv": {
+      "sha256": "7b5d9ac14374d20969d7de36c96d216ee13290c03ad1470aaae23f1027a1f21f",
+      "bytes": 676546
+    },
+    "data/raw/claramed1200_csic.tsv": {
+      "sha256": "cbc42bdd339369c8364dc90739000bb4da91bf65525b63ec809f53b672866151",
+      "bytes": 1004652
+    }
+  },
+  "evidence": {
+    "evidence/source_cards/xnli_hf_README.md": {
+      "sha256": "e951158edde65027380c20e827c3c2ac7ca9903bff0ff65209806b9d71a0607a",
+      "bytes": 20789
+    },
+    "evidence/licenses/XNLI_LICENSE.txt": {
+      "sha256": "1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00",
+      "bytes": 19332
+    },
+    "evidence/source_cards/XNLI_UPSTREAM_README.md": {
+      "sha256": "4e86be59f176e08b11ef31b1a1224f068aa52fa10d283fca0890b1a4e2b87612",
+      "bytes": 4546
+    },
+    "evidence/source_cards/multinli_hf_README.md": {
+      "sha256": "00ec72f4c5f5837a62dd71d611a3db7b3893277e4be20761ac9aaba9bbf3dc96",
+      "bytes": 7803
+    },
+    "evidence/source_cards/gem_cochrane_README.md": {
+      "sha256": "26630639d6e408292da8eaefd4e3f9bb0b064bbaa80dc8385f9c63bd65720a13",
+      "bytes": 16372
+    },
+    "evidence/source_cards/claramed1200_hf_README.md": {
+      "sha256": "ddc4232938942f5776d8c08aa196c62a4071acc6c109e468fa4f4857dfd24767",
+      "bytes": 4627
+    },
+    "evidence/source_cards/claramed1200_csic_dc.xml": {
+      "sha256": "b5659d96981c047064c28b165e7ef5e3da84a970625f53f9bb1e92b69aac2e6d",
+      "bytes": 7370
+    },
+    "evidence/source_cards/qwen_model_README.md": {
+      "sha256": "b19c806a904db6dc878a0462e70b551f6b7ac78dfbb88c2eb966ca2b9109ae15",
+      "bytes": 4917
+    },
+    "evidence/licenses/qwen_LICENSE.txt": {
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "bytes": 11343
+    }
+  },
+  "processed_outputs": {
+    "data/processed/xnli_bilingual_sample.csv": {
+      "bytes": 2005456,
+      "sha256": "4093c6d85ab652526b2f5c5d6fa219cf79192a2107eeebc07371911b30099944"
+    },
+    "data/processed/split_manifest.csv": {
+      "bytes": 159376,
+      "sha256": "135b13886a53efc25ad39c06c53bccfdd0a5c6bdbcd5c4ebc360d2a7bba6e06e"
+    },
+    "data/processed/clinical_candidate_sample.csv": {
+      "bytes": 204158,
+      "sha256": "f05268fdeae16a5b149956a09caa37ddf59d94296ecf696906a380f36058a364"
+    }
+  }
+}

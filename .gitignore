@@ -1,0 +1,16 @@
+data/raw/*
+!data/raw/.gitkeep
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+__MACOSX/
+._*
+# Adapter and merged weights live on Hugging Face, not in git
+*.safetensors
+*.gguf
+*.bin
+*.pt
+# Clinical probe text (GEM / CLARA-MeD) must never be committed
+annotation/*.csv
+annotation/*.xlsx

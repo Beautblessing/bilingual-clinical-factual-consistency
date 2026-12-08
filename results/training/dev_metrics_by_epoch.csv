@@ -1,0 +1,10 @@
+model,epoch,language,n,accuracy,macro_f1,recall_entailment,recall_neutral,recall_contradiction,invalid_rate
+LoRA epoch 1 dev,1,all,360,0.7639,0.7579,0.8667,0.575,0.85,0.0
+LoRA epoch 1 dev,1,en,180,0.8056,0.7975,0.9,0.5833,0.9333,0.0
+LoRA epoch 1 dev,1,es,180,0.7222,0.7179,0.8333,0.5667,0.7667,0.0
+LoRA epoch 2 dev,2,all,360,0.7444,0.7484,0.7333,0.775,0.725,0.0
+LoRA epoch 2 dev,2,en,180,0.7833,0.788,0.75,0.8167,0.7833,0.0
+LoRA epoch 2 dev,2,es,180,0.7056,0.7088,0.7167,0.7333,0.6667,0.0
+LoRA epoch 3 dev,3,all,360,0.7472,0.7496,0.6917,0.775,0.775,0.0
+LoRA epoch 3 dev,3,en,180,0.7778,0.7799,0.7167,0.7833,0.8333,0.0
+LoRA epoch 3 dev,3,es,180,0.7167,0.7189,0.6667,0.7667,0.7167,0.0
