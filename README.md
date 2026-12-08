@@ -49,7 +49,7 @@ The adapter weights are not stored in this repository; download the model from H
 
 ## Reproduce
 
-Everything runs in Google Colab (a free T4 GPU is enough; training takes about 11 minutes). Run the four notebooks in [`notebooks/`](notebooks/) in this order:
+Everything runs in Google Colab (a T4 GPU is enough; training takes about 11 minutes). Run the four notebooks in [`notebooks/`](notebooks/) in this order:
 
 | # | Notebook | What it does | Main output |
 |---|---|---|---|
